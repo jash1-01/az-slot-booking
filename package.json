@@ -1,0 +1,31 @@
+{
+  "name": "az-slot-booking",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test",
+    "setup": "npm ci && npm start"
+  },
+  "description": "",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jash1-01/az-slot-booking.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/jash1-01/az-slot-booking/issues"
+  },
+  "homepage": "https://github.com/jash1-01/az-slot-booking#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
