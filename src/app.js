@@ -17,4 +17,11 @@ app.get("/health", (req, res) => {
   });
 });
 
+app.get("/mentors", (req, res) => {
+  res.json([
+    { id: 1, name: "Asha", subject: "Graphs" },
+    { id: 2, name: "Imran", subject: "SQL" },
+  ]);
+});
+
 export default app;

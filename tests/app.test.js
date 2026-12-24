@@ -41,3 +41,14 @@ test("GET /health returns server health", async () => {
   assert.equal(data.status, "ok");
   assert.equal(data.service, "az-booking");
 });
+
+test("GET /mentors returns a list of mentors", async () => {
+  const response = await fetch(`${baseURL}/mentors`);
+
+  assert.equal(response.status, 200);
+
+  const mentors = await response.json();
+
+  assert.equal(mentors.length, 2);
+  assert.equal(mentors[0].subject, "Graphs");
+});
